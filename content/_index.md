@@ -15,8 +15,10 @@ sections:
     content:
       title: News
       text: |-
+        - <2026-08> One paper accepted to CCS.
         - <2025-12> Promoted to tenure-track associate professor in the IMAI. 
         - <2025-11> Selected for the Overseas Young Talents Program (海外优青).
+        - <2025-08> Received a Young Scientists Fund (Category C) grant.
         - <2025-06> One paper accepted to ICSE.
         - <2025-06> One paper accepted to USENIX Security.
         - <2025-02> Joined WHU as a tenure-track assistant professor.
@@ -38,6 +40,12 @@ sections:
       text: |-
 
         \* Denotes the Corresponding Author.
+
+        - **Automatically Learning Vulnerability Patterns for Scalable Static Analysis of Web Applications**.
+
+          Penghui Li, Josef Sarfati Korich, Songchen Yao, <u>Changhua Luo</u>, Jianjia Yu, Yinzhi Cao, Junfeng Yang.
+
+          In Proceedings of The 33rd ACM Conference on Computer and Communications Security (CCS), Oct 2026.
 
         - **Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly**.
 
@@ -111,14 +119,15 @@ sections:
       title: Services
       text: |-
         **Teaching**
-        - Software security (2025 Fall)
-        - Software security experiment (2025 Fall)
+        - Software security (2025 Fall, 2026 Fall)
+        - Software security experiment (2025 Fall, 2026 Fall)
 
         **Technical Program Committee**
+        - Usenix Security, 2027
         - The Web Conference, 2026
-        - IEEE International Conference on Parallel and Distributed Systems (ICPADS), 2024
         - The ACM International Workshop on Fuzzing (FUZZING), 2025
         - IEEE Transactions on Software Engineering (TSE), 2025
+        - IEEE International Conference on Parallel and Distributed Systems (ICPADS), 2024
 
       filters:
         folders:
