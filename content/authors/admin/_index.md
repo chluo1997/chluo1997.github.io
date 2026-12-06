@@ -25,7 +25,7 @@ organizations:
     url: https://www.whu.edu.cn/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests primarily lie in software security and program analysis,. Recently, I mainly worked on developing techniques for automatically detecting and patching vulnerabilities in software.
+bio: My research interests primarily lie in software security and program analysis, Recently, I mainly worked on developing techniques for automatically detecting and patching vulnerabilities in software.
 
 # Interests to show in About widget
 interests:
@@ -63,9 +63,9 @@ social:
 highlight_name: true
 ---
 
-I am a tenure-track associate professor in the [Institute for Math & AI](https://imai.whu.edu.cn/index.htm) and a professor in the [School of Cyber Science and Engineering(国家网络安全学院)](https://cse.whu.edu.cn/) at [Wuhan University](https://www.whu.edu.cn/).  Prior to that, I was a postdoctoral scholar in the [System Security Lab](https://i.cs.hku.hk/~cqian/) at HKU. I received my Ph.D. from the Chinese University of Hong Kong under the supervision of [Prof. Wei Meng](https://www.cse.cuhk.edu.hk/~wei/) and received my B.Eng. from Wuhan University.
+I am a tenure-track associate professor in the [Institute for Math & AI](https://imai.whu.edu.cn/index.htm) and a professor in the [School of Cyber Science and Engineering (国家网络安全学院)](https://cse.whu.edu.cn/) at [Wuhan University](https://www.whu.edu.cn/). I joined Wuhan University in 2025, where I lead my own research group as an **independent principal investigator**. I am also affiliated with the [NIS&P Lab](https://nisplab.whu.edu.cn/). Before joining Wuhan University, I was a postdoctoral scholar in the [System Security Lab](https://i.cs.hku.hk/~cqian/) at the University of Hong Kong. I received my Ph.D. from the Chinese University of Hong Kong under the supervision of [Prof. Wei Meng](https://www.cse.cuhk.edu.hk/~wei/) and my B.Eng. from Wuhan University.
 
-My research focuses on program analysis and software security.  I prioritize analyzing and addressing **security problems with real-world implications**. My first- and corresponding-author papers have discovered over 100 high-severity security vulnerabilities in real-world software infrastructure such as Chrome and OpenSSL. These efforts have been recognized with vulnerability bounty awards exceeding *200,000* USD from major companies such as Google.
+My research focuses on system and software security. I prioritize **security problems that affect real-world systems and their users**. My work as *sole first author or sole corresponding author* has uncovered numerous *high-severity* vulnerabilities and led to fixes in widely used software such as Chrome, Safari, and OpenSSL, as well as in emerging AI agent projects such as OpenClaw, OpenHands, and AutoGPT. My works have received **US$203,000 in bug bounties** from companies including Google.
 
-<span style="color: red;">I am actively seeking <strong>highly motivated</strong> Ph.D. and master’s students. If you are interested in security and have experience through CTF or security research, please feel free to reach out to me at chluo2502@whu.edu.cn.</span>
+I am actively recruiting highly motivated students for Ph.D. and master’s degree programs at Wuhan University. If you are interested in security and have experience in CTF or research on system security or AI agent security, please contact me at chluo2502@whu.edu.cn. I am currently not accepting applications from outside China, including those funded by the China Scholarship Council (CSC).
 
