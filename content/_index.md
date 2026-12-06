@@ -15,10 +15,12 @@ sections:
     content:
       title: News
       text: |-
+        - <2026-12> One paper accepted to USENIX Security.
+        - <2026-09> One paper accepted to NDSS.
         - <2026-08> One paper accepted to CCS.
         - <2025-12> Promoted to tenure-track associate professor in the IMAI. 
         - <2025-11> Selected for the Overseas Young Talents Program (海外优青).
-        - <2025-08> Received a Young Scientists Fund (Category C) grant.
+        - <2025-08> Received a Young Scientists Fund (Category C) (青年基金C类) grant.
         - <2025-06> One paper accepted to ICSE.
         - <2025-06> One paper accepted to USENIX Security.
         - <2025-02> Joined WHU as a tenure-track assistant professor.
@@ -40,6 +42,18 @@ sections:
       text: |-
 
         \* Denotes the Corresponding Author.
+
+        - **Understanding and Detecting Cross–Language Lifetime Bugs in Chromium–OS Integration Layer**
+
+          <u>Changhua Luo</u>, Qian Wang*.
+
+          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+
+        - **Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage**
+
+          Yi Yang, Mingxue Zhang*, Yuxiang Ma, Cong Zhang, Penghui Li, <u>Changhua Luo</u>, Weina Niu, Kui Ren.
+
+          In Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
 
         - **Automatically Learning Vulnerability Patterns for Scalable Static Analysis of Web Applications**.
 
