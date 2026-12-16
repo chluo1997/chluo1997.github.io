@@ -15,7 +15,7 @@ sections:
     content:
       title: News
       text: |-
-        - <2026-12> One paper accepted to USENIX Security.
+        - <2026-12> Three papers accepted to USENIX Security.
         - <2026-09> One paper accepted to NDSS.
         - <2026-08> One paper accepted to CCS.
         - <2025-12> Promoted to tenure-track associate professor in the IMAI. 
@@ -42,6 +42,20 @@ sections:
       text: |-
 
         \* Denotes the Corresponding Author.
+
+        - **KubeOmni: Detecting and Exploiting Operator-Mediated Privilege Escalation in Kubernetes**
+
+          Zeyang Zhuang, <u>Changhua Luo</u>*.
+
+          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+
+        - **Mise en Place: Environment-Aware Hybrid Fuzzing for PHP Web Applications**
+
+          Jiaming Liang, <u>Changhua Luo</u>*, Qian Wang.
+
+          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+
+          <span style="color: red;">The first paper by my graduate student at Wuhan University.</span>
 
         - **Understanding and Detecting Cross–Language Lifetime Bugs in Chromium–OS Integration Layer**
 
@@ -137,11 +151,10 @@ sections:
         - Software security experiment (2025 Fall, 2026 Fall)
 
         **Technical Program Committee**
-        - Usenix Security, 2027
-        - The Web Conference, 2026
-        - The ACM International Workshop on Fuzzing (FUZZING), 2025
-        - IEEE Transactions on Software Engineering (TSE), 2025
-        - IEEE International Conference on Parallel and Distributed Systems (ICPADS), 2024
+        - **2027:** USENIX Security, ACM CCS
+        - **2026:** The Web Conference (WWW)
+        - **2025:** ACM International Workshop on Fuzzing (FUZZING), IEEE Transactions on Software Engineering (TSE)
+        - **2024:** IEEE International Conference on Parallel and Distributed Systems (ICPADS)
 
       filters:
         folders:
