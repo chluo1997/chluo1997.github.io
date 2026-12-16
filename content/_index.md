@@ -41,101 +41,99 @@ sections:
       title: Publications
       text: |-
 
-        \* Denotes the Corresponding Author.
+      \* denotes corresponding authors; underlined names indicate students in my lab.
 
-        - **KubeOmni: Detecting and Exploiting Operator-Mediated Privilege Escalation in Kubernetes**
+- **KubeOmni: Detecting and Exploiting Operator-Mediated Privilege Escalation in Kubernetes**
 
-          Zeyang Zhuang, <u>Changhua Luo</u>*.
+  Zeyang Zhuang, **Changhua Luo**\*.
 
-          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+  In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
-        - **Mise en Place: Environment-Aware Hybrid Fuzzing for PHP Web Applications**
+- **Mise en Place: Environment-Aware Hybrid Fuzzing for PHP Web Applications**
 
-          Jiaming Liang, <u>Changhua Luo</u>*, Qian Wang.
+  <u>Jiaming Liang</u>, **Changhua Luo**\*, Qian Wang.
 
-          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+  In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
-          <span style="color: red;">The first paper by my graduate student at Wuhan University.</span>
+- **Understanding and Detecting Cross–Language Lifetime Bugs in Chromium–OS Integration Layer**
 
-        - **Understanding and Detecting Cross–Language Lifetime Bugs in Chromium–OS Integration Layer**
+  **Changhua Luo**, Qian Wang\*.
 
-          <u>Changhua Luo</u>, Qian Wang*.
+  In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
-          In Proceedings of The 36th USENIX Security Symposium, August 2027.
+- **Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage**
 
-        - **Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage**
+  Yi Yang, Mingxue Zhang\*, Yuxiang Ma, Cong Zhang, Penghui Li, **Changhua Luo**, Weina Niu, Kui Ren.
 
-          Yi Yang, Mingxue Zhang*, Yuxiang Ma, Cong Zhang, Penghui Li, <u>Changhua Luo</u>, Weina Niu, Kui Ren.
+  In Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
 
-          In Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
+- **Automatically Learning Vulnerability Patterns for Scalable Static Analysis of Web Applications**.
 
-        - **Automatically Learning Vulnerability Patterns for Scalable Static Analysis of Web Applications**.
+  Penghui Li, Josef Sarfati Korich, Songchen Yao, **Changhua Luo**, Jianjia Yu, Yinzhi Cao, Junfeng Yang.
 
-          Penghui Li, Josef Sarfati Korich, Songchen Yao, <u>Changhua Luo</u>, Jianjia Yu, Yinzhi Cao, Junfeng Yang.
+  In Proceedings of The 33rd ACM Conference on Computer and Communications Security (CCS), Oct 2026.
 
-          In Proceedings of The 33rd ACM Conference on Computer and Communications Security (CCS), Oct 2026.
+- **Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly**.
 
-        - **Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly**.
+  Jiayi Lin, **Changhua Luo**\*, Mingxue Zhang, Lanteng Lin, Penghui Li, Chenxiong Qian.
 
-          Jiayi Lin, <u>Changhua Luo*</u>, Mingxue Zhang, Lanteng Lin, Penghui Li, Chenxiong Qian.
+  In Proceedings of 48th International Conference on Software Engineering (ICSE), research track, April 2026.
 
-          In Proceedings of 48th International Conference on Software Engineering (ICSE), research track, April 2026.
+- **IDFuzz: Intelligent Directed Grey-box Fuzzing**.
 
-        - **IDFuzz: Intelligent Directed Grey-box Fuzzing**.
+  Yiyang Chen, Chao Zhang\*, Long Wang\*, Wenyu Zhu, **Changhua Luo**, Nuoqi Gui, Zheyu Ma, Xingjian Zhang, and Bingkai Su.
 
-          Yiyang Chen, Chao Zhang*, Long Wang*, Wenyu Zhu, <u>Changhua Luo</u>, Nuoqi Gui, Zheyu Ma, Xingjian Zhang, and Bingkai Su
+  In Proceedings of The 34th USENIX Security Symposium, August 2025.
 
-          In Proceedings of The 34th USENIX Security Symposium, August 2025.
+- **Predator: Directed Web Application Fuzzing for Efficient Vulnerability Validation**. [[PDF]](papers/sp25_predator.pdf)[[code]](https://github.com/cuhk-seclab/Predator)
 
-        - **Predator: Directed Web Application Fuzzing for Efficient Vulnerability Validation**. [[PDF]](papers/sp25_predator.pdf)[[code]](https://github.com/cuhk-seclab/Predator)
+  Chenlin Wang, Wei Meng, **Changhua Luo**, and Penghui Li.
 
-          Chenlin Wang, Wei Meng, <u>Changhua Luo</u>, and Penghui Li.
+  In Proceedings of The 46th IEEE Symposium on Security and Privacy (Oakland), May 2025.
 
-          In Proceedings of The 46th IEEE Symposium on Security and Privacy (Oakland), May 2025.
+- **Automatic Library Fuzzing through API Relation Evolvement**. [[PDF]](papers/ndss25_nexzzer.pdf)[[code]](https://figshare.com/s/9539927ac84ee6a7ac14)
 
-        - **Automatic Library Fuzzing through API Relation Evolvement**. [[PDF]](papers/ndss25_nexzzer.pdf)[[code]](https://figshare.com/s/9539927ac84ee6a7ac14)
+  Jiayi Lin, Qingyu Zhang, Junzhe Li, Chenxin Sun, Hao Zhou, **Changhua Luo**\*, and Chenxiong Qian\*.
 
-          Jiayi Lin, Qingyu Zhang, Junzhe Li, Chenxin Sun, Hao Zhou, <u>Changhua Luo</u>\*, and Chenxiong Qian*.
+  In Proceedings of The 32nd Annual Network and Distributed System Security Symposium (NDSS), Feb 2025.
 
-          In Proceedings of The 32nd Annual Network and Distributed System Security Symposium (NDSS), Feb 2025.
+- **Test Suites Guided Vulnerability Validation for Node.js Applications**. [[PDF]](papers/ccs24_jsgo.pdf)[[code]](https://github.com/WHU-seclab/JSGo)
 
-        - **Test Suites Guided Vulnerability Validation for Node.js Applications**. [[PDF]](papers/ccs24_jsgo.pdf)[[code]](https://github.com/WHU-seclab/JSGo)
+  **Changhua Luo**, Penghui Li, Wei Meng, Chao Zhang.
 
-          <u>Changhua Luo</u>, Penghui Li, Wei Meng, Chao Zhang. 
+  In Proceedings of The 31st ACM Conference on Computer and Communications Security (CCS), Oct 2024.
 
-          In Proceedings of The 31st ACM Conference on Computer and Communications Security (CCS), Oct 2024.
+- **Holistic Concolic Execution for Dynamic Web Applications via Symbolic Interpreter Analysis**. [[PDF]](papers/sp24_sia.pdf)[[code]](https://github.com/secureweb/symphp)
 
-        - **Holistic Concolic Execution for Dynamic Web Applications via Symbolic Interpreter Analysis**. [[PDF]](papers/sp24_sia.pdf)[[code]](https://github.com/secureweb/symphp)
+  Penghui Li, Wei Meng, Mingxue Zhang, Chenlin Wang, **Changhua Luo**.
 
-          Penghui Li, Wei Meng, Mingxue Zhang, Chenlin Wang, <u>Changhua Luo</u>. 
+  In Proceedings of The 45th IEEE Symposium on Security and Privacy (Oakland), May 2024.
 
-          In Proceedings of The 45th IEEE Symposium on Security and Privacy (Oakland), May 2024.
+- **Strengthening Supply Chain Security with Fine-grained Safe Patch Identification**. [[PDF]](papers/icse24_spatch.pdf)[[code]](https://github.com/cuhk-seclab/SPatch)
 
-        - **Strengthening Supply Chain Security with Fine-grained Safe Patch Identification**. [[PDF]](papers/icse24_spatch.pdf)[[code]](https://github.com/cuhk-seclab/SPatch)
+  **Changhua Luo**, Wei Meng, Shuai Wang.
 
-          <u>Changhua Luo</u>, Wei Meng, Shuai Wang. 
+  In Proceedings of 46th International Conference on Software Engineering (ICSE), research track, April 2024.
 
-          In Proceedings of 46th International Conference on Software Engineering (ICSE), research track, April 2024.
+- **SelectFuzz: Efficient Directed Fuzzing with Selective Path Exploration**. [[PDF]](papers/sp23_selectfuzz.pdf)[[code]](https://github.com/cuhk-seclab/SelectFuzz)
 
-        - **SelectFuzz: Efficient Directed Fuzzing with Selective Path Exploration**. [[PDF]](papers/sp23_selectfuzz.pdf)[[code]](https://github.com/cuhk-seclab/SelectFuzz)
+  **Changhua Luo**, Wei Meng, Penghui Li.
 
-          <u>Changhua Luo</u>, Wei Meng, Penghui Li.
+  In Proceedings of The 44th IEEE Symposium on Security and Privacy (Oakland), May 2023.
 
-          In Proceedings of The 44th IEEE Symposium on Security and Privacy (Oakland), May 2023.
+- **TChecker: Precise Static Inter-Procedural Analysis for Detecting Taint-Style Vulnerabilities in PHP Applications**. [[PDF]](papers/ccs22_tchecker.pdf)[[code]](https://github.com/cuhk-seclab/TChecker)
 
-        - **TChecker: Precise Static Inter-Procedural Analysis for Detecting Taint-Style Vulnerabilities in PHP Applications**. [[PDF]](papers/ccs22_tchecker.pdf)[[code]](https://github.com/cuhk-seclab/TChecker)
+  **Changhua Luo**, Penghui Li, Wei Meng.
 
-          <u>Changhua Luo</u>, Penghui Li, Wei Meng. 
+  In Proceedings of The 29th ACM Conference on Computer and Communications Security (CCS), Nov 2022.
 
-          In Proceedings of The 29th ACM Conference on Computer and Communications Security (CCS), Nov 2022.
+  <span style="color: red;">&#9733; ACM CCS 2022 Best Paper Honorable Mention, 20/971=2.06%.</span>
 
-          <span style="color: red;">&#9733; ACM CCS 2022 Best Paper Honorable Mention, 20/971=2.06%.</span>
+- **On the Feasibility of Automated Built-in Function Modeling for PHP Symbolic Execution**. [[PDF]](papers/www21_xsym.pdf)[[code]](https://github.com/cuhk-seclab/xsym)
 
-        - **On the Feasibility of Automated Built-in Function Modeling for PHP Symbolic Execution**. [[PDF]](papers/www21_xsym.pdf)[[code]](https://github.com/cuhk-seclab/xsym)
+  Penghui Li, Wei Meng, Kangjie Lu, **Changhua Luo**.
 
-          Penghui Li, Wei Meng, Kangjie Lu, <u>Changhua Luo</u>. 
-
-          In Proceedings of the 30th Web Conference (WWW), security track, Feb 2021.
+  In Proceedings of the 30th Web Conference (WWW), security track, Feb 2021.
       filters:
         folders:
           - publications
