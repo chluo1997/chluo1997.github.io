@@ -41,7 +41,7 @@ sections:
       title: Publications
       text: |-
 
-* denotes corresponding authors; underlined names indicate students in my lab.
+\* denotes corresponding authors; underlined names indicate students in my lab.
 
 - **KubeOmni: Detecting and Exploiting Operator-Mediated Privilege Escalation in Kubernetes**
 
