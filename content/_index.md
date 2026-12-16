@@ -41,29 +41,29 @@ sections:
       title: Publications
       text: |-
 
-      \* denotes corresponding authors; underlined names indicate students in my lab.
+* denotes corresponding authors; underlined names indicate students in my lab.
 
 - **KubeOmni: Detecting and Exploiting Operator-Mediated Privilege Escalation in Kubernetes**
 
-  Zeyang Zhuang, **Changhua Luo**\*.
+  Zeyang Zhuang, **Changhua Luo** *.
 
   In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
 - **Mise en Place: Environment-Aware Hybrid Fuzzing for PHP Web Applications**
 
-  <u>Jiaming Liang</u>, **Changhua Luo**\*, Qian Wang.
+  <u>Jiaming Liang</u>, **Changhua Luo** *, Qian Wang.
 
   In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
 - **Understanding and Detecting Cross–Language Lifetime Bugs in Chromium–OS Integration Layer**
 
-  **Changhua Luo**, Qian Wang\*.
+  **Changhua Luo**, Qian Wang*.
 
   In Proceedings of The 36th USENIX Security Symposium, August 2027.
 
 - **Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage**
 
-  Yi Yang, Mingxue Zhang\*, Yuxiang Ma, Cong Zhang, Penghui Li, **Changhua Luo**, Weina Niu, Kui Ren.
+  Yi Yang, Mingxue Zhang*, Yuxiang Ma, Cong Zhang, Penghui Li, **Changhua Luo**, Weina Niu, Kui Ren.
 
   In Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
 
@@ -75,13 +75,13 @@ sections:
 
 - **Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly**.
 
-  Jiayi Lin, **Changhua Luo**\*, Mingxue Zhang, Lanteng Lin, Penghui Li, Chenxiong Qian.
+  Jiayi Lin, **Changhua Luo** *, Mingxue Zhang, Lanteng Lin, Penghui Li, Chenxiong Qian.
 
   In Proceedings of 48th International Conference on Software Engineering (ICSE), research track, April 2026.
 
 - **IDFuzz: Intelligent Directed Grey-box Fuzzing**.
 
-  Yiyang Chen, Chao Zhang\*, Long Wang\*, Wenyu Zhu, **Changhua Luo**, Nuoqi Gui, Zheyu Ma, Xingjian Zhang, and Bingkai Su.
+  Yiyang Chen, Chao Zhang*, Long Wang*, Wenyu Zhu, **Changhua Luo**, Nuoqi Gui, Zheyu Ma, Xingjian Zhang, and Bingkai Su.
 
   In Proceedings of The 34th USENIX Security Symposium, August 2025.
 
@@ -93,7 +93,7 @@ sections:
 
 - **Automatic Library Fuzzing through API Relation Evolvement**. [[PDF]](papers/ndss25_nexzzer.pdf)[[code]](https://figshare.com/s/9539927ac84ee6a7ac14)
 
-  Jiayi Lin, Qingyu Zhang, Junzhe Li, Chenxin Sun, Hao Zhou, **Changhua Luo**\*, and Chenxiong Qian\*.
+  Jiayi Lin, Qingyu Zhang, Junzhe Li, Chenxin Sun, Hao Zhou, **Changhua Luo** *, and Chenxiong Qian*.
 
   In Proceedings of The 32nd Annual Network and Distributed System Security Symposium (NDSS), Feb 2025.
 
@@ -134,6 +134,8 @@ sections:
   Penghui Li, Wei Meng, Kangjie Lu, **Changhua Luo**.
 
   In Proceedings of the 30th Web Conference (WWW), security track, Feb 2021.
+
+  
       filters:
         folders:
           - publications
